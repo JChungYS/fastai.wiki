@@ -60,4 +60,9 @@ Answered from Quora:
 
 https://www.quora.com/Does-adding-more-layers-always-result-in-more-accuracy-in-convolutional-neural-networks#:~:text=Not%20necessarily.,accuracy%20on%20the%20test%20data.&text=Hence%2C%20increasing%20depth%20need%20not%20be%20your,to%20option%20for%20increasing%20accuracy. 
 
-### What strategy to choose a model with different layers? Then how often more layers mean longer training time?
+### What strategy to choose a model with different layers? 
+There used to be a formula to calculate, recently tend to have the opinion of trial and error.
+https://www.researchgate.net/post/How_to_decide_the_number_of_hidden_layers_and_nodes_in_a_hidden_layer
+
+### Then how often more layers mean longer training time?
+I guess so. 
