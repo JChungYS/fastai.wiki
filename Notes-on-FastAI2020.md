@@ -40,8 +40,14 @@ learn.fine_tune(1)
 ```
 
 ```
+withresnet34
 epoch	train_loss	valid_loss	error_rate	time
 0	0.174371	0.021575	0.005413	00:47
 epoch	train_loss	valid_loss	error_rate	time
 0	0.060978	0.011289	0.006766	00:52
+
+With resnet50
+0	0.094480	0.017229	0.004736	00:56
+epoch	train_loss	valid_loss	error_rate	time
+0	0.051758	0.015762	0.004060	01:13
 ```
