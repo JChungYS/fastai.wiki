@@ -21,10 +21,12 @@ What are the differences between the biases of human learning and the overfittin
 
 I think they are very similar, if not the same. Biases can be some kinds of overfitting in human mind, based on the pre-trained models or inherited models in the brains. The models are coming with the default world views and presuppositions, which would probably allow the feedback mechanism to modify the model in the brain cells. I assume that no one has all the data in the universe and the power to test/analyze all the data. Thus, I think we can assume overfitting and different degree of biases in the human mind is inevitable. In such a case, what is the implication of how should we learn and perceive others and the world? 
  
-The outcome of the fastAI
+The outcome of the fastAI(September 5th 2020)
+
 #caption Results from the following code of FATAI:
 
-# CLICK ME
+
+'''# CLICK ME
 from fastai.vision.all import *
 path = untar_data(URLs.PETS)/'images'
 
