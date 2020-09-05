@@ -38,7 +38,7 @@ dls = ImageDataLoaders.from_name_func(
 learn = cnn_learner(dls, resnet34, metrics=error_rate)
 learn.fine_tune(1)
 ```
-##Comapring loss and Error with resnet34,50 and 101:
+## Comapring loss and Error with resnet34,50 and 101:
 
 ```
 epoch	train_loss	valid_loss	error_rate	time
@@ -54,4 +54,4 @@ with resnet101
 
 
 ```
-###Is the more layer of the same model the better performance?
+### Is the more layer of the same model the better performance?
