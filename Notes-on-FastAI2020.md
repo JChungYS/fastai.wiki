@@ -26,7 +26,7 @@ The outcome of the fastAI(September 5th 2020)
 #caption Results from the following code of FATAI:
 
 
-'''# CLICK ME
+```# CLICK ME
 from fastai.vision.all import *
 path = untar_data(URLs.PETS)/'images'
 
@@ -37,11 +37,11 @@ dls = ImageDataLoaders.from_name_func(
 
 learn = cnn_learner(dls, resnet34, metrics=error_rate)
 learn.fine_tune(1)
+```
 
-
-
+```
 epoch	train_loss	valid_loss	error_rate	time
 0	0.174371	0.021575	0.005413	00:47
 epoch	train_loss	valid_loss	error_rate	time
 0	0.060978	0.011289	0.006766	00:52
-
+```
