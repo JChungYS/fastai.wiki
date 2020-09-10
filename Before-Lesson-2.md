@@ -13,6 +13,7 @@ epoch	train_loss	valid_loss	error_rate	time
 Compare with training done before with Gradient about one week ago.
 
 Comapring loss and Error with resnet34,50 and 101:
+```
 epoch	train_loss	valid_loss	error_rate	time
 with resnet34
 0	0.174371	0.021575	0.005413	00:47
@@ -23,9 +24,11 @@ With resnet50
 with resnet101
 0	0.084284	0.012888	0.003383	01:25
 0	0.052609	0.013262	0.002706	02:00
---
+```
+
 
 Questions:
+
 1. Why the rate is higher in today's experiment?
 
 
